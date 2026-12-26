@@ -1,6 +1,6 @@
 cask "strikebrain-viewer" do
-  version "0.15.0"
-  sha256 "eb70350e8fc18d3514b02c7b9003eca0e9523a4d15df7bb67b26576c505ea0f4"
+  version "0.16.0"
+  sha256 "2c9ef700f0164d0f8d39a21990651ae405406b0a923f92ed93a90728829b1d5f"
 
   url "https://github.com/seandearnaley/strikebrain-viewer/releases/download/v#{version}/Strikebrain-Viewer-#{version}-macos-arm64.dmg"
   name "Strikebrain Viewer"
